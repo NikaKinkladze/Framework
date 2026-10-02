@@ -1,0 +1,16 @@
+{
+  "browserName": "chromium",
+  "headless": false,
+  "maximize": true,
+  "slowMoMs": 0,
+
+  "timeouts": {
+    "timeoutCondition": 30,
+    "timeoutPageLoad": 60
+  },
+
+  "artifacts": {
+    "screenshotOnFailure": true,
+    "traceOnFailure": true
+  }
+}
